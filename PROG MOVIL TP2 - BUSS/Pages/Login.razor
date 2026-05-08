@@ -1,0 +1,109 @@
+﻿@page "/login"
+
+<PageTitle>Iniciar Sesión</PageTitle>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-dark text-white text-center py-3">
+                    <h4 class="mb-0">
+                        <span class="bi bi-lock-fill me-2"></span>
+                        Control de Acceso
+                    </h4>
+                </div>
+
+                <div class="card-body p-4">
+
+                    @* Mensaje de resultado *@
+                    @if (mensajeVisible)
+                    {
+                        <div class="alert @claseMensaje alert-dismissible fade show" role="alert">
+                            <span class="bi @iconoMensaje me-2"></span>
+                            @mensaje
+                            <button type="button" class="btn-close"
+                                    @onclick="() => mensajeVisible = false"></button>
+                        </div>
+                    }
+
+                    <div class="mb-3">
+                        <label for="usuario" class="form-label fw-semibold">
+                            <span class="bi bi-person-fill me-1"></span> Usuario
+                        </label>
+                        <input id="usuario"
+                               type="text"
+                               class="form-control"
+                               placeholder="Ingrese su usuario"
+                               @bind="usuario"
+                               @bind:event="oninput" />
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="contrasena" class="form-label fw-semibold">
+                            <span class="bi bi-key-fill me-1"></span> Contraseña
+                        </label>
+                        <input id="contrasena"
+                               type="password"
+                               class="form-control"
+                               placeholder="Ingrese su contraseña"
+                               @bind="contrasena"
+                               @bind:event="oninput"
+                               @onkeydown="HandleKeyDown" />
+                    </div>
+
+                    <div class="d-grid">
+                        <button class="btn btn-dark btn-lg"
+                                @onclick="ValidarCredenciales"
+                                disabled="@string.IsNullOrWhiteSpace(usuario)">
+                            <span class="bi bi-box-arrow-in-right me-2"></span>
+                            Ingresar
+                        </button>
+                    </div>
+
+                </div>
+
+                <div class="card-footer text-center text-muted small py-2">
+                    Usuario: <code>alumno</code> | Contraseña: <code>1234</code>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+@code {
+    private string usuario = string.Empty;
+    private string contrasena = string.Empty;
+
+    private bool mensajeVisible = false;
+    private string mensaje = string.Empty;
+    private string claseMensaje = string.Empty;
+    private string iconoMensaje = string.Empty;
+
+    private void ValidarCredenciales()
+    {
+        if (usuario == "alumno" && contrasena == "1234")
+        {
+            mensaje = "✅ Acceso concedido. ¡Bienvenido al sistema!";
+            claseMensaje = "alert-success";
+            iconoMensaje = "bi-check-circle-fill";
+        }
+        else
+        {
+            mensaje = "❌ Credenciales incorrectas. Verifique su usuario y contraseña.";
+            claseMensaje = "alert-danger";
+            iconoMensaje = "bi-x-circle-fill";
+        }
+
+        mensajeVisible = true;
+    }
+
+    private void HandleKeyDown(KeyboardEventArgs e)
+    {
+        if (e.Key == "Enter")
+        {
+            ValidarCredenciales();
+        }
+    }
+}

@@ -1,0 +1,33 @@
+## .gitignore para proyectos .NET / Blazor
+
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# JetBrains Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Blazor WASM publish output
+wwwroot/_framework/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

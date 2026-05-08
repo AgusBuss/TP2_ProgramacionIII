@@ -1,0 +1,279 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|c:\\users\\usuario\\source\\repos\\prog movil tp2\\prog movil tp2 - buss\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|solutionrelative:prog movil tp2 - buss\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|c:\\users\\usuario\\source\\repos\\prog movil tp2\\prog movil tp2 - buss\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|solutionrelative:prog movil tp2 - buss\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|c:\\users\\usuario\\source\\repos\\prog movil tp2\\prog movil tp2 - buss\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|solutionrelative:prog movil tp2 - buss\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|c:\\users\\usuario\\source\\repos\\prog movil tp2\\prog movil tp2 - buss\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|solutionrelative:prog movil tp2 - buss\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|c:\\users\\usuario\\source\\repos\\prog movil tp2\\prog movil tp2 - buss\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|solutionrelative:prog movil tp2 - buss\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|c:\\users\\usuario\\source\\repos\\prog movil tp2\\prog movil tp2 - buss\\components\\saludo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|solutionrelative:prog movil tp2 - buss\\components\\saludo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|c:\\users\\usuario\\source\\repos\\prog movil tp2\\prog movil tp2 - buss\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|solutionrelative:prog movil tp2 - buss\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|c:\\users\\usuario\\source\\repos\\prog movil tp2\\prog movil tp2 - buss\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|solutionrelative:prog movil tp2 - buss\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|c:\\users\\usuario\\source\\repos\\prog movil tp2\\prog movil tp2 - buss\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|solutionrelative:prog movil tp2 - buss\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|c:\\users\\usuario\\source\\repos\\prog movil tp2\\prog movil tp2 - buss\\pages\\listapersonas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|solutionrelative:prog movil tp2 - buss\\pages\\listapersonas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|c:\\users\\usuario\\source\\repos\\prog movil tp2\\prog movil tp2 - buss\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|solutionrelative:prog movil tp2 - buss\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|c:\\users\\usuario\\source\\repos\\prog movil tp2\\prog movil tp2 - buss\\prog movil tp2 - buss.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|solutionrelative:prog movil tp2 - buss\\prog movil tp2 - buss.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|c:\\users\\usuario\\source\\repos\\prog movil tp2\\prog movil tp2 - buss\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|solutionrelative:prog movil tp2 - buss\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|c:\\users\\usuario\\source\\repos\\prog movil tp2\\prog movil tp2 - buss\\tp2_programacioniii.csproj||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|solutionrelative:prog movil tp2 - buss\\tp2_programacioniii.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|c:\\users\\usuario\\source\\repos\\prog movil tp2\\prog movil tp2 - buss\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{6EACE02F-0E2E-5FBD-D3E1-9500750E27AA}|PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj|solutionrelative:prog movil tp2 - buss\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\App.razor",
+              "RelativeDocumentMoniker": "PROG MOVIL TP2 - BUSS\\App.razor",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\App.razor*",
+              "RelativeToolTip": "PROG MOVIL TP2 - BUSS\\App.razor*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T15:58:57.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "PROG MOVIL TP2 - BUSS\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Layout\\NavMenu.razor*",
+              "RelativeToolTip": "PROG MOVIL TP2 - BUSS\\Layout\\NavMenu.razor*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T15:59:05.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\_Imports.razor",
+              "RelativeDocumentMoniker": "PROG MOVIL TP2 - BUSS\\_Imports.razor",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\_Imports.razor*",
+              "RelativeToolTip": "PROG MOVIL TP2 - BUSS\\_Imports.razor*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T14:11:07.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.razor",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Pages\\Login.razor",
+              "RelativeDocumentMoniker": "PROG MOVIL TP2 - BUSS\\Pages\\Login.razor",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Pages\\Login.razor",
+              "RelativeToolTip": "PROG MOVIL TP2 - BUSS\\Pages\\Login.razor",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAABsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T16:02:03.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "PROG MOVIL TP2 - BUSS\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Layout\\MainLayout.razor*",
+              "RelativeToolTip": "PROG MOVIL TP2 - BUSS\\Layout\\MainLayout.razor*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T15:59:15.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Saludo.razor",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Components\\Saludo.razor",
+              "RelativeDocumentMoniker": "PROG MOVIL TP2 - BUSS\\Components\\Saludo.razor",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Components\\Saludo.razor",
+              "RelativeToolTip": "PROG MOVIL TP2 - BUSS\\Components\\Saludo.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T16:00:01.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Models\\Persona.cs",
+              "RelativeDocumentMoniker": "PROG MOVIL TP2 - BUSS\\Models\\Persona.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Models\\Persona.cs",
+              "RelativeToolTip": "PROG MOVIL TP2 - BUSS\\Models\\Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T14:10:59.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\wwwroot\\css\\app.css",
+              "RelativeDocumentMoniker": "PROG MOVIL TP2 - BUSS\\wwwroot\\css\\app.css",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\wwwroot\\css\\app.css",
+              "RelativeToolTip": "PROG MOVIL TP2 - BUSS\\wwwroot\\css\\app.css",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAUwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-08T16:02:32.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "PROG MOVIL TP2 - BUSS\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\wwwroot\\index.html",
+              "RelativeToolTip": "PROG MOVIL TP2 - BUSS\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-05-08T16:02:19.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ListaPersonas.razor",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Pages\\ListaPersonas.razor",
+              "RelativeDocumentMoniker": "PROG MOVIL TP2 - BUSS\\Pages\\ListaPersonas.razor",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Pages\\ListaPersonas.razor",
+              "RelativeToolTip": "PROG MOVIL TP2 - BUSS\\Pages\\ListaPersonas.razor",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T16:01:23.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "PROG MOVIL TP2 - BUSS\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Pages\\Home.razor",
+              "RelativeToolTip": "PROG MOVIL TP2 - BUSS\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T16:00:59.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PROG MOVIL TP2 - BUSS",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj",
+              "RelativeDocumentMoniker": "PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj",
+              "RelativeToolTip": "PROG MOVIL TP2 - BUSS\\PROG MOVIL TP2 - BUSS.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-08T14:09:54.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Program.cs",
+              "RelativeDocumentMoniker": "PROG MOVIL TP2 - BUSS\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\Program.cs",
+              "RelativeToolTip": "PROG MOVIL TP2 - BUSS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T14:10:27.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TP2_ProgramacionIII.csproj",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\TP2_ProgramacionIII.csproj",
+              "RelativeDocumentMoniker": "PROG MOVIL TP2 - BUSS\\TP2_ProgramacionIII.csproj",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\TP2_ProgramacionIII.csproj",
+              "RelativeToolTip": "PROG MOVIL TP2 - BUSS\\TP2_ProgramacionIII.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-08T14:10:18.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\.gitignore",
+              "RelativeDocumentMoniker": "PROG MOVIL TP2 - BUSS\\.gitignore",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\PROG MOVIL TP2\\PROG MOVIL TP2 - BUSS\\.gitignore",
+              "RelativeToolTip": "PROG MOVIL TP2 - BUSS\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-08T14:09:16.633Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

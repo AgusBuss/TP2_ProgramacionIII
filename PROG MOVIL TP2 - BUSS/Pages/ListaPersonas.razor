@@ -1,0 +1,70 @@
+﻿@page "/lista-personas"
+
+<PageTitle>Lista de Personas</PageTitle>
+
+<div class="container-fluid mt-4">
+    <h2 class="mb-4">
+        <span class="bi bi-people-fill me-2"></span>
+        Lista de Personas
+    </h2>
+
+    <div class="table-responsive">
+        <table class="table table-striped table-hover table-bordered align-middle shadow-sm">
+            <thead class="table-dark">
+                <tr>
+                    <th>#</th>
+                    <th>Foto</th>
+                    <th>Nombre Completo</th>
+                    <th>Email</th>
+                    <th>Domicilio</th>
+                    <th>Fecha de Nacimiento</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var persona in personas)
+                {
+                    <tr>
+                        <td>@persona.Id</td>
+                        <td>
+                            <img src="@persona.RutaImagen"
+                                 alt="Foto de @persona.NombreCompleto"
+                                 class="rounded-circle"
+                                 style="width:50px; height:50px; object-fit:cover;" />
+                        </td>
+                        <td>@persona.NombreCompleto</td>
+                        <td>
+                            <a href="mailto:@persona.Email">@persona.Email</a>
+                        </td>
+                        <td>@persona.Domicilio</td>
+                        <td>@persona.FechaNacimiento.ToString("dd/MM/yyyy")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <p class="text-muted small mt-2">
+        Total de registros: <strong>@personas.Count</strong>
+    </p>
+</div>
+
+@code {
+    private List<Persona> personas = new();
+
+    protected override void OnInitialized()
+    {
+        personas = new List<Persona>
+        {
+            new Persona { Id = 1,  NombreCompleto = "Ana Laura Martínez",  Email = "ana.martinez@mail.com",    Domicilio = "Av. Siempreviva 742, CABA",       FechaNacimiento = new DateTime(1995, 3, 12),  RutaImagen = "images/persona-generica.png" },
+            new Persona { Id = 2,  NombreCompleto = "Carlos Eduardo Ruiz",  Email = "carlos.ruiz@mail.com",     Domicilio = "Calle Falsa 123, Córdoba",        FechaNacimiento = new DateTime(1988, 7, 25),  RutaImagen = "images/persona-generica.png" },
+            new Persona { Id = 3,  NombreCompleto = "María Fernanda López", Email = "mf.lopez@mail.com",        Domicilio = "San Martín 456, Rosario",          FechaNacimiento = new DateTime(2000, 1, 8),   RutaImagen = "images/persona-generica.png" },
+            new Persona { Id = 4,  NombreCompleto = "Diego Alejandro Gómez",Email = "d.gomez@mail.com",         Domicilio = "Belgrano 890, Mendoza",            FechaNacimiento = new DateTime(1992, 11, 30), RutaImagen = "images/persona-generica.png" },
+            new Persona { Id = 5,  NombreCompleto = "Sofía Valentina Torres",Email = "sofia.torres@mail.com",   Domicilio = "Rivadavia 321, Tucumán",           FechaNacimiento = new DateTime(1997, 5, 17),  RutaImagen = "images/persona-generica.png" },
+            new Persona { Id = 6,  NombreCompleto = "Matías Ignacio Herrera",Email = "m.herrera@mail.com",      Domicilio = "Mitre 654, Santa Fe",              FechaNacimiento = new DateTime(1985, 9, 3),   RutaImagen = "images/persona-generica.png" },
+            new Persona { Id = 7,  NombreCompleto = "Valentina Paz Romero",  Email = "val.romero@mail.com",     Domicilio = "Sarmiento 111, La Plata",          FechaNacimiento = new DateTime(2001, 6, 22),  RutaImagen = "images/persona-generica.png" },
+            new Persona { Id = 8,  NombreCompleto = "Lucas Adrián Flores",   Email = "l.flores@mail.com",       Domicilio = "Pellegrini 777, Mar del Plata",    FechaNacimiento = new DateTime(1990, 4, 14),  RutaImagen = "images/persona-generica.png" },
+            new Persona { Id = 9,  NombreCompleto = "Camila Belén Acosta",   Email = "c.acosta@mail.com",       Domicilio = "Colón 999, Salta",                 FechaNacimiento = new DateTime(1998, 8, 29),  RutaImagen = "images/persona-generica.png" },
+            new Persona { Id = 10, NombreCompleto = "Nicolás Ezequiel Vega", Email = "n.vega@mail.com",         Domicilio = "Moreno 222, Neuquén",              FechaNacimiento = new DateTime(1993, 12, 5),  RutaImagen = "images/persona-generica.png" },
+        };
+    }
+}
